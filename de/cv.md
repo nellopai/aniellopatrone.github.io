@@ -9,6 +9,20 @@ ref: cv
 <section>
 <div class="biography">
 <div class="item">
+  <div class="timespan">2026</div>
+  <div class="pic">
+    <div class="dot"></div>
+  </div>
+  <div class="desc">
+    <b>Eigene Forschung</b> im Bereich Robot Learning: Preprint als alleiniger Autor, <a href="https://arxiv.org/abs/2612.05650" target="_blank" rel="noopener">&bdquo;When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT&ldquo;</a> (arXiv, cs.CV und cs.RO).
+    <ul>
+      <li>Vergleich des vortrainierten Vision-Language-Action-Modells SmolVLA (450M Parameter) mit einer von Grund auf trainierten Diffusion Policy auf einer Laptop-GPU, mit drei Trainings-Seeds und gepaarten Signifikanztests</li>
+      <li>Bei gleicher Anzahl an Trainingsschritten erreicht SmolVLA 42&nbsp;% Erfolgsquote gegenüber 10&nbsp;%; wird nur sein Vision-Encoder angepasst, ist es die genaueste und robusteste Policy der Studie (68&nbsp;%, 54&ndash;61&nbsp;% bei visuellen Störungen)</li>
+      <li>Ein DDIM-Sampler mit 10 Schritten senkt die Latenz der Diffusion Policy um das Zehnfache auf 212&nbsp;ms pro Action-Chunk; Code und Ergebnisse pro Episode gibt es auf <a href="https://github.com/nellopai/pusht-vla" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</div>
+<div class="item">
   <div class="timespan">2021&ndash;heute</div>
   <div class="pic">
     <div class="dot"></div>

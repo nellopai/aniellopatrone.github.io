@@ -9,6 +9,20 @@ ref: cv
 <section>
 <div class="biography">
 <div class="item">
+  <div class="timespan">2026</div>
+  <div class="pic">
+    <div class="dot"></div>
+  </div>
+  <div class="desc">
+    <b>Independent research</b> in robot learning: sole-author preprint <a href="https://arxiv.org/abs/2612.05650" target="_blank" rel="noopener">&ldquo;When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT&rdquo;</a> (arXiv, cs.CV and cs.RO).
+    <ul>
+      <li>Compared the pretrained vision-language-action model SmolVLA (450M parameters) with a Diffusion Policy trained from scratch on a consumer laptop GPU, with three training seeds and paired significance tests</li>
+      <li>At equal training steps SmolVLA reaches 42% success vs. 10%; adapting only its vision encoder makes it the most accurate and robust policy in the study (68%, 54&ndash;61% under visual perturbations)</li>
+      <li>A 10-step DDIM sampler cuts Diffusion Policy latency 10&times; to 212&nbsp;ms per action chunk; code and per-episode results are on <a href="https://github.com/nellopai/pusht-vla" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </div>
+</div>
+<div class="item">
   <div class="timespan">2021&ndash;today</div>
   <div class="pic">
     <div class="dot"></div>
