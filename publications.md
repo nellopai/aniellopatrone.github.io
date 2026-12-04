@@ -1,5 +1,5 @@
 ---
-description: "Papers, patents and conference presentations of Aniello R. Patrone on computer vision and mathematical image analysis."
+description: "Papers, patents and conference presentations of Aniello R. Patrone on computer vision, robot learning and mathematical image analysis."
 title: "Publications"
 permalink: "/publications/"
 layout: page
@@ -10,6 +10,11 @@ ref: publications
 See my <a href="https://scholar.google.at/citations?hl=en&user=TE0GJuMAAAAJ" target="_blank" rel="noopener">Google Scholar</a> page for a full list.
 
 Papers:
+
+* <strong>When does a small VLA pay off? A controlled study of SmolVLA and Diffusion Policy on PushT</strong><br/>
+    <strong>A. R. Patrone</strong>.<br/>
+    <em>arXiv preprint arXiv:2612.05650 [cs.CV, cs.RO]</em>, 2026
+    [<a href="https://arxiv.org/abs/2612.05650" target="_blank" rel="noopener">arXiv</a>] [<a href="https://github.com/nellopai/pusht-vla" target="_blank" rel="noopener">Code</a>]
 
 * <strong>On a spatial-temporal decomposition of optical flow</strong><br/>
     <strong>A. R. Patrone</strong> and O. Scherzer.<br/>
