@@ -42,6 +42,10 @@ defaults:
   - scope: {path: ""}
     values:
       image: /assets/images/og-image.jpg
+  # files shared only by direct link (e.g. CV PDFs): keep them out of sitemap.xml
+  - scope: {path: "assets/files"}
+    values:
+      sitemap: false
 
 # repo files that are not part of the site
 exclude:
