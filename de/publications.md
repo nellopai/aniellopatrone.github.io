@@ -11,9 +11,9 @@ Eine vollständige Liste finden Sie auf meinem <a href="https://scholar.google.a
 
 Fachartikel:
 
-* <strong>When does a small VLA pay off? A controlled study of SmolVLA and Diffusion Policy on PushT</strong><br/>
+* <strong>When does a small VLA pay off? A controlled study of SmolVLA, Diffusion Policy and ACT on PushT and ALOHA</strong><br/>
     <strong>A. R. Patrone</strong>.<br/>
-    <em>arXiv preprint arXiv:2612.05650 [cs.CV, cs.RO]</em>, 2026
+    <em>arXiv preprint arXiv:2612.05650 [cs.CV, cs.RO, cs.LG]</em>, 2026
     [<a href="https://arxiv.org/abs/2612.05650" target="_blank" rel="noopener">arXiv</a>] [<a href="https://github.com/nellopai/pusht-vla" target="_blank" rel="noopener">Code</a>]
 
 * <strong>On a spatial-temporal decomposition of optical flow</strong><br/>

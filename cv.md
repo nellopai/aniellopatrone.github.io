@@ -14,10 +14,11 @@ ref: cv
     <div class="dot"></div>
   </div>
   <div class="desc">
-    <b>Independent research</b> in robot learning: sole-author preprint <a href="https://arxiv.org/abs/2612.05650" target="_blank" rel="noopener">&ldquo;When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT&rdquo;</a> (arXiv, cs.CV and cs.RO).
+    <b>Independent research</b> in robot learning: sole-author preprint <a href="https://arxiv.org/abs/2612.05650" target="_blank" rel="noopener">&ldquo;When Does a Small VLA Pay Off? A Controlled Study of SmolVLA, Diffusion Policy and ACT on PushT and ALOHA&rdquo;</a> (arXiv, cs.CV, cs.RO and cs.LG).
     <ul>
-      <li>Compared the pretrained vision-language-action model SmolVLA (450M parameters) with a Diffusion Policy trained from scratch on a consumer laptop GPU, with three training seeds and paired significance tests</li>
-      <li>At equal training steps SmolVLA reaches 42% success vs. 10%; adapting only its vision encoder makes it the most accurate and robust policy in the study (68%, 54&ndash;61% under visual perturbations)</li>
+      <li>Compared the pretrained vision-language-action model SmolVLA (450M parameters) with Diffusion Policy and ACT trained from scratch on a consumer laptop GPU, with three training seeds for every headline configuration and paired significance tests</li>
+      <li>On PushT, at equal training steps SmolVLA reaches 42% success vs. 10%; adapting only its vision encoder makes it the most accurate and robust policy in the study (68%, 54&ndash;61% under visual perturbations)</li>
+      <li>On ALOHA transfer cube (rendered 3D scenes), SmolVLA's frozen default recipe matches the task-specific ACT, and blurring the input raises it from 74% to 89%</li>
       <li>A 10-step DDIM sampler cuts Diffusion Policy latency 10&times; to 212&nbsp;ms per action chunk; code and per-episode results are on <a href="https://github.com/nellopai/pusht-vla" target="_blank" rel="noopener">GitHub</a></li>
     </ul>
   </div>

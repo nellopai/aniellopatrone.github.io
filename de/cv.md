@@ -14,10 +14,11 @@ ref: cv
     <div class="dot"></div>
   </div>
   <div class="desc">
-    <b>Eigene Forschung</b> im Bereich Robot Learning: Preprint als alleiniger Autor, <a href="https://arxiv.org/abs/2612.05650" target="_blank" rel="noopener">&bdquo;When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT&ldquo;</a> (arXiv, cs.CV und cs.RO).
+    <b>Eigene Forschung</b> im Bereich Robot Learning: Preprint als alleiniger Autor, <a href="https://arxiv.org/abs/2612.05650" target="_blank" rel="noopener">&bdquo;When Does a Small VLA Pay Off? A Controlled Study of SmolVLA, Diffusion Policy and ACT on PushT and ALOHA&ldquo;</a> (arXiv, cs.CV, cs.RO und cs.LG).
     <ul>
-      <li>Vergleich des vortrainierten Vision-Language-Action-Modells SmolVLA (450M Parameter) mit einer von Grund auf trainierten Diffusion Policy auf einer Laptop-GPU, mit drei Trainings-Seeds und gepaarten Signifikanztests</li>
-      <li>Bei gleicher Anzahl an Trainingsschritten erreicht SmolVLA 42&nbsp;% Erfolgsquote gegenüber 10&nbsp;%; wird nur sein Vision-Encoder angepasst, ist es die genaueste und robusteste Policy der Studie (68&nbsp;%, 54&ndash;61&nbsp;% bei visuellen Störungen)</li>
+      <li>Vergleich des vortrainierten Vision-Language-Action-Modells SmolVLA (450M Parameter) mit von Grund auf trainierten Policies (Diffusion Policy und ACT) auf einer Laptop-GPU, mit drei Trainings-Seeds für jede zentrale Konfiguration und gepaarten Signifikanztests</li>
+      <li>Auf PushT erreicht SmolVLA bei gleicher Anzahl an Trainingsschritten 42&nbsp;% Erfolgsquote gegenüber 10&nbsp;%; wird nur sein Vision-Encoder angepasst, ist es die genaueste und robusteste Policy der Studie (68&nbsp;%, 54&ndash;61&nbsp;% bei visuellen Störungen)</li>
+      <li>Auf ALOHA Transfer Cube (gerenderte 3D-Szenen) ist SmolVLA mit eingefrorenem Vision-Encoder so gut wie das aufgabenspezifische ACT; ein Weichzeichnen der Eingabebilder hebt die Erfolgsquote von 74&nbsp;% auf 89&nbsp;%</li>
       <li>Ein DDIM-Sampler mit 10 Schritten senkt die Latenz der Diffusion Policy um das Zehnfache auf 212&nbsp;ms pro Action-Chunk; Code und Ergebnisse pro Episode gibt es auf <a href="https://github.com/nellopai/pusht-vla" target="_blank" rel="noopener">GitHub</a></li>
     </ul>
   </div>
