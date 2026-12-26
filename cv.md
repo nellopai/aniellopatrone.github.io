@@ -21,6 +21,12 @@ ref: cv
       <li>On ALOHA transfer cube (rendered 3D scenes), SmolVLA's frozen default recipe matches the task-specific ACT, and blurring the input raises it from 74% to 89%</li>
       <li>A 10-step DDIM sampler cuts Diffusion Policy latency 10&times; to 212&nbsp;ms per action chunk; code and per-episode results are on <a href="https://github.com/nellopai/pusht-vla" target="_blank" rel="noopener">GitHub</a></li>
     </ul>
+    Follow-up study, <a href="https://github.com/nellopai/vla-listen" target="_blank" rel="noopener">vla-listen</a> (in progress): does a small VLA understand its instruction, or only recognise it?
+    <ul>
+      <li>On LIBERO-Goal (one kitchen scene, ten tasks, only the sentence says which), SmolVLA reaches 88% with its training sentence, but 21&ndash;40% when the sentence is reworded, about 0% in German or Italian, and 16% with a single typo</li>
+      <li>A frozen multilingual sentence encoder as the language input, trained on English only, raises German, Italian, French and Chinese from 0% to 54&ndash;66% zero-shot</li>
+      <li>A small local LLM (4B, 4-bit) that maps the request to a training sentence brings all four languages to 75&ndash;90%, and unchanged it lifts pi0.5 and a second SmolVLA checkpoint to 82&ndash;95%; three training seeds and paired significance tests</li>
+    </ul>
   </div>
 </div>
 <div class="item">

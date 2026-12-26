@@ -21,6 +21,12 @@ ref: cv
       <li>Auf ALOHA Transfer Cube (gerenderte 3D-Szenen) ist SmolVLA mit eingefrorenem Vision-Encoder so gut wie das aufgabenspezifische ACT; ein Weichzeichnen der Eingabebilder hebt die Erfolgsquote von 74&nbsp;% auf 89&nbsp;%</li>
       <li>Ein DDIM-Sampler mit 10 Schritten senkt die Latenz der Diffusion Policy um das Zehnfache auf 212&nbsp;ms pro Action-Chunk; Code und Ergebnisse pro Episode gibt es auf <a href="https://github.com/nellopai/pusht-vla" target="_blank" rel="noopener">GitHub</a></li>
     </ul>
+    Folgestudie <a href="https://github.com/nellopai/vla-listen" target="_blank" rel="noopener">vla-listen</a> (laufend): Versteht ein kleines VLA-Modell seine Anweisung, oder erkennt es sie nur wieder?
+    <ul>
+      <li>Auf LIBERO-Goal (eine Küchenszene, zehn Aufgaben, nur der Satz sagt, welche) erreicht SmolVLA mit dem Trainingssatz 88&nbsp;%, mit umformulierten Sätzen 21&ndash;40&nbsp;%, auf Deutsch oder Italienisch etwa 0&nbsp;% und mit einem einzigen Tippfehler 16&nbsp;%</li>
+      <li>Ein eingefrorener mehrsprachiger Satz-Encoder als Spracheingabe, nur auf Englisch trainiert, hebt Deutsch, Italienisch, Französisch und Chinesisch zero-shot von 0&nbsp;% auf 54&ndash;66&nbsp;%</li>
+      <li>Ein kleines lokales LLM (4B, 4-Bit), das die Anfrage einem Trainingssatz zuordnet, bringt alle vier Sprachen auf 75&ndash;90&nbsp;%, und hebt unverändert auch pi0.5 und einen zweiten SmolVLA-Checkpoint auf 82&ndash;95&nbsp;%; drei Trainings-Seeds und gepaarte Signifikanztests</li>
+    </ul>
   </div>
 </div>
 <div class="item">
